@@ -62,3 +62,20 @@ button{font:inherit}.theme-toggle{background:var(--surface);color:var(--ink);bor
 
 .features+.features{margin-top:20px}.features+.cat-gallery{margin-top:44px}.section-links{justify-content:center;margin-top:34px}
 @media(max-width:760px){.features+.features{margin-top:14px}.features+.cat-gallery{margin-top:30px}}
+
+/* Cat Criminal — the next game, a dark "coming soon" header */
+.criminal-hero{background:radial-gradient(120% 90% at 80% 0%,#3b2350 0%,#1a1626 55%,#120f1a 100%);color:#f6efe4;padding:56px 0 64px;border-bottom:1px solid #2c2438}
+.criminal-hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:center}
+.criminal-eyebrow{color:#ffb35c}
+.criminal-eyebrow .dot{background:#ff6b3d}
+.criminal-copy h1{font-size:clamp(44px,6vw,76px);line-height:1;letter-spacing:-1.5px;margin:14px 0 18px;color:#ffd27a;text-shadow:0 3px 0 #7a2d16,0 10px 30px rgba(255,120,60,.25)}
+.criminal-lead{font-size:16px;line-height:1.6;color:#e7ddd0;max-width:520px}
+.criminal-tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.criminal-tags span{font-size:12px;font-weight:700;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#f6efe4}
+.criminal-soon{font-size:14px;color:#cbbfd8}
+.criminal-soon span{color:#ffb35c;margin:0 4px}
+.criminal-soon a{color:#ffd27a;font-weight:700}
+.criminal-poster{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
+.criminal-poster img{display:block;width:100%;height:auto}
+@media(max-width:900px){.criminal-hero .wrap{grid-template-columns:1fr;gap:28px}.criminal-poster{order:-1}.criminal-hero{padding:28px 0 44px}}
+@media(max-width:760px){.criminal-copy h1{margin-top:10px}.criminal-lead{font-size:15px}}
