@@ -96,3 +96,29 @@ button{font:inherit}.theme-toggle{background:var(--surface);color:var(--ink);bor
 .game-body .store-link{flex:1}
 .criminal-copy h2{font-size:clamp(42px,5.5vw,70px);line-height:1.05;letter-spacing:-1.5px;margin:14px 0 18px;color:#ffd27a}
 @media(max-width:760px){.studio-intro{grid-template-columns:1fr;gap:24px;padding-block:34px 16px}.studio-art{min-height:0;max-width:440px;width:100%;justify-self:center}.studio-intro .hero-actions{flex-wrap:wrap}.header nav>a.nav-games{display:inline-flex}.header nav>a.nav-play{display:none}#games{padding-top:32px;padding-bottom:42px}.game-body .store-link{min-width:120px}.studio-note{font-size:11px}}
+
+/* Playful arcade identity */
+body:has(.studio-intro){background-image:radial-gradient(circle at 12% 10%,#f5aa6220,transparent 30%),radial-gradient(circle at 90% 28%,#9a83e522,transparent 32%)}
+body:has(.studio-intro) .header{height:86px}
+.studio-intro{padding-block:44px 26px;gap:28px}
+.studio-intro h1{font-size:clamp(42px,6vw,86px);font-weight:900;letter-spacing:-.055em}
+.studio-art{border-radius:36px;background:radial-gradient(circle at 50% 45%,#f9d68a 0%,#eab8dd 65%,#a8a0e6 100%);border:0;box-shadow:0 18px 45px #59457a30;overflow:hidden}
+.studio-art:before{content:"✦";position:absolute;top:10%;left:10%;font-size:54px;color:#fff9;transform:rotate(12deg)}
+.studio-art:after{content:"✧";position:absolute;right:9%;top:12%;font-size:62px;color:#fff9;pointer-events:none}
+.studio-art img{animation:cat-bob 4s ease-in-out infinite alternate}
+.studio-art img+img{animation:cat-bob-two 4.6s ease-in-out infinite alternate}
+@keyframes cat-bob{from{transform:translateY(0) rotate(-9deg)}to{transform:translateY(-12px) rotate(-4deg)}}
+@keyframes cat-bob-two{from{transform:translateY(8%) rotate(9deg)}to{transform:translateY(1%) rotate(14deg)}}
+.studio-intro .button{background:#7046d4;color:white;box-shadow:0 5px 0 #4c2a9c;font-size:16px}
+#games .game-card{border-radius:28px;box-shadow:0 10px 0 var(--line),0 20px 45px #0001;position:relative}
+#games .game-card:hover{transform:translateY(-5px)}
+#games .game-cover{position:relative}
+#games .game-cover:after{content:"▶";position:absolute;right:16px;bottom:16px;width:52px;height:52px;display:grid;place-items:center;background:#fff;color:#7046d4;border-radius:50%;box-shadow:0 5px 20px #0004;font-size:20px}
+#games .game-tag{color:var(--ink);background:var(--sage);border-radius:30px;padding:6px 12px;align-self:flex-start}
+#games .store-link{border:0;background:var(--sage);min-height:48px}
+.criminal-hero{background:radial-gradient(ellipse at 80% 10%,#66327c,transparent 65%),linear-gradient(135deg,#14101e,#27152d);border-block:1px solid #76467c}
+.criminal-poster{border:1px solid #c883df55;box-shadow:0 0 45px #b96aff30,0 24px 60px #0007}
+.feature{border:1px solid var(--line);transition:transform .2s}
+.feature:hover{transform:translateY(-3px)}
+@media(max-width:760px){body:has(.studio-intro) .header{height:72px}.studio-intro{padding-top:28px}.studio-intro h1{font-size:clamp(38px,9vw,58px)}.studio-art{border-radius:24px}.studio-art:before,.studio-art:after{font-size:38px}}
+@media(prefers-reduced-motion:reduce){.studio-art img{animation:none!important}.game-card:hover,.feature:hover{transform:none!important}}
